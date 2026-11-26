@@ -1,0 +1,17 @@
+{
+  "id": "cfd16946-f980-4305-a10c-d3c2c54a1206",
+  "name": "Level-1-xxxxxxxxxxxxxxxx",
+  "category": "level",
+  "kind": "Physical architecture",
+  "edge": "detached",
+  "parent": null,
+  "level": 1,
+  "objects": [
+    {
+      "id": "76a7307a-84c9-434b-9191-e0dd58f87c2c",
+      "kind": "function",
+      "name": "Level-2-xxxxxxxxxxxxxxxx",
+      "definitionId": "198a5afd-7caf-4fe3-b549-5c987925a57f"
+    }
+  ]
+}

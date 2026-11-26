@@ -1,0 +1,17 @@
+{
+  "id": "70335fdb-5b84-4338-8b47-3bf47f0d659c",
+  "name": "Level-6-xxxxxxxxxxxxxxxx",
+  "category": "level",
+  "kind": "Physical architecture",
+  "edge": "decompose",
+  "parent": "2c49f691-c08e-4e40-91c0-85367b106892",
+  "level": 1,
+  "objects": [
+    {
+      "id": "a660efab-d167-4fb6-a658-7fb850f829bc",
+      "kind": "function",
+      "name": "Level-7-xxxxxxxxxxxxxxxx",
+      "definitionId": "babe3c49-33be-4ba3-83f7-1977afc62bb3"
+    }
+  ]
+}
